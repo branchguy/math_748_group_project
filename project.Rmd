@@ -544,8 +544,9 @@ cv_predictions %>%
     x = "Predicted Probability",
     y = "Mean Count"
   ) +
-  theme_minimal() +
-  ggsave("probability_cluster.png", width=6, height=3, units = "in")
+  theme_minimal() 
+  # +
+  # ggsave("probability_cluster.png", width=6, height=3, units = "in")
 
 cv_scores <- cv_predictions %>%
   group_by(fold) %>%
