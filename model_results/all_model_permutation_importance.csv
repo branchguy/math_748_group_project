@@ -1,0 +1,29 @@
+"model","feature","RMSE_increase"
+"Boosting","category_name",1.7367408864187
+"Lasso","category_name",0.0531415614235489
+"Linear","category_name",3.49939994283227
+"Random forest","category_name",0.79861208963023
+"Boosting","customer_segment",0
+"Lasso","customer_segment",0
+"Linear","customer_segment",0.00010787644027251
+"Random forest","customer_segment",0.0133403606056864
+"Boosting","market",0
+"Lasso","market",0
+"Linear","market",0.001326501635693
+"Random forest","market",-0.0671696742170222
+"Boosting","order_item_discount_rate",0.0194961522524769
+"Lasso","order_item_discount_rate",0.0242006771324128
+"Linear","order_item_discount_rate",0.0331883791106264
+"Random forest","order_item_discount_rate",-0.0363489062336129
+"Boosting","order_item_product_price",0.0179221276486601
+"Lasso","order_item_product_price",1.89833579916693
+"Linear","order_item_product_price",0.00339230097046084
+"Random forest","order_item_product_price",0.727290430986168
+"Boosting","order_item_quantity",0.377485579463652
+"Lasso","order_item_quantity",0.523764626488472
+"Linear","order_item_quantity",0.688345035605352
+"Random forest","order_item_quantity",0.557731204052312
+"Boosting","order_region",-0.00697680282497496
+"Lasso","order_region",-0.00337972663159292
+"Linear","order_region",-0.0106367683237731
+"Random forest","order_region",-0.01544644209964

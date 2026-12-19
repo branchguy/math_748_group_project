@@ -1,0 +1,82 @@
+"term","estimate"
+"(Intercept)",0.861222275920102
+"order_item_quantity",4.70036407491641
+"order_item_product_price",0.087774649439325
+"order_item_discount_rate",-20.8894555863384
+"category_nameAs Seen on  TV!",0
+"category_nameBaby ",0
+"category_nameBaseball & Softball",0
+"category_nameBasketball",0
+"category_nameBooks ",0
+"category_nameBoxing & MMA",0
+"category_nameCameras ",1.46063157358862
+"category_nameCamping & Hiking",0
+"category_nameCardio Equipment",7.27212652784356
+"category_nameCDs ",0
+"category_nameChildren's Clothing",0
+"category_nameCleats",0
+"category_nameComputers",0
+"category_nameConsumer Electronics",0
+"category_nameCrafts",0
+"category_nameDVDs",0
+"category_nameElectronics",0
+"category_nameFishing",3.24639720381534
+"category_nameFitness Accessories",0
+"category_nameGarden",0
+"category_nameGirls' Apparel",0
+"category_nameGolf Apparel",0
+"category_nameGolf Bags & Carts",0
+"category_nameGolf Balls",-2.23297674730402
+"category_nameGolf Gloves",0
+"category_nameGolf Shoes",0
+"category_nameHealth and Beauty",0
+"category_nameHockey",0
+"category_nameHunting & Shooting",0
+"category_nameIndoor/Outdoor Games",0
+"category_nameKids' Golf Clubs",0
+"category_nameLacrosse",0
+"category_nameMen's Clothing",0
+"category_nameMen's Footwear",0
+"category_nameMen's Golf Clubs",0
+"category_nameMusic",0
+"category_namePet Supplies",0
+"category_nameShop By Sport",-2.16694896913212
+"category_nameSoccer",0
+"category_nameSporting Goods",0
+"category_nameStrength Training",-35.0296267675604
+"category_nameTennis & Racquet",0
+"category_nameToys",0
+"category_nameTrade-In",0
+"category_nameVideo Games",0
+"category_nameWater Sports",0
+"category_nameWomen's Apparel",0
+"category_nameWomen's Clothing",0
+"category_nameWomen's Golf Clubs",0
+"customer_segmentCorporate",0
+"customer_segmentHome Office",0
+"marketEurope",0
+"marketLATAM",0
+"marketPacific Asia",0
+"marketUSCA",0
+"order_regionCaribbean",0
+"order_regionCentral Africa",0
+"order_regionCentral America",0
+"order_regionCentral Asia",0
+"order_regionEast Africa",0
+"order_regionEast of USA",0
+"order_regionEastern Asia",0
+"order_regionEastern Europe",0
+"order_regionNorth Africa",0
+"order_regionNorthern Europe",0
+"order_regionOceania",-1.37410653867212
+"order_regionSouth America",0
+"order_regionSouth Asia",0
+"order_regionSouth of  USA ",0
+"order_regionSoutheast Asia",0
+"order_regionSouthern Africa",0
+"order_regionSouthern Europe",0
+"order_regionUS Center ",0
+"order_regionWest Africa",0
+"order_regionWest Asia",0
+"order_regionWest of USA ",0
+"order_regionWestern Europe",0

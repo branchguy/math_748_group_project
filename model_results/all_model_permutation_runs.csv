@@ -1,0 +1,85 @@
+"model","feature","repetition","RMSE_increase"
+"Linear","order_item_quantity",1,0.689979504799467
+"Lasso","order_item_quantity",1,0.52384284950908
+"Random forest","order_item_quantity",1,0.554949065033327
+"Boosting","order_item_quantity",1,0.382894121562146
+"Linear","order_item_quantity",2,0.688140985769195
+"Lasso","order_item_quantity",2,0.523814931297622
+"Random forest","order_item_quantity",2,0.594564681654163
+"Boosting","order_item_quantity",2,0.375163344038697
+"Linear","order_item_quantity",3,0.686914616247392
+"Lasso","order_item_quantity",3,0.523636098658713
+"Random forest","order_item_quantity",3,0.523679865469447
+"Boosting","order_item_quantity",3,0.374399272790114
+"Linear","order_item_product_price",1,0.00499247062475661
+"Lasso","order_item_product_price",1,1.88689028045485
+"Random forest","order_item_product_price",1,0.702631944839951
+"Boosting","order_item_product_price",1,0.010176788008053
+"Linear","order_item_product_price",2,-0.0117828508986264
+"Lasso","order_item_product_price",2,1.9611456411525
+"Random forest","order_item_product_price",2,0.758344248585587
+"Boosting","order_item_product_price",2,0.01218312282559
+"Linear","order_item_product_price",3,0.0169672831852523
+"Lasso","order_item_product_price",3,1.84697147589344
+"Random forest","order_item_product_price",3,0.720895099532967
+"Boosting","order_item_product_price",3,0.0314064721123373
+"Linear","order_item_discount_rate",1,0.0352889117570356
+"Lasso","order_item_discount_rate",1,0.0262051624595756
+"Random forest","order_item_discount_rate",1,-0.0399459231425965
+"Boosting","order_item_discount_rate",1,0.0226356944266257
+"Linear","order_item_discount_rate",2,0.0384108060474375
+"Lasso","order_item_discount_rate",2,0.0280810802099012
+"Random forest","order_item_discount_rate",2,-0.056480848998774
+"Boosting","order_item_discount_rate",2,0.0207147938448742
+"Linear","order_item_discount_rate",3,0.0258654195274062
+"Lasso","order_item_discount_rate",3,0.0183157887277616
+"Random forest","order_item_discount_rate",3,-0.0126199465594681
+"Boosting","order_item_discount_rate",3,0.0151379684859307
+"Linear","category_name",1,3.46673745309704
+"Lasso","category_name",1,0.0580520378919971
+"Random forest","category_name",1,0.692254168084446
+"Boosting","category_name",1,1.69466045567299
+"Linear","category_name",2,3.53032408774517
+"Lasso","category_name",2,0.0409097472337834
+"Random forest","category_name",2,0.829387344721226
+"Boosting","category_name",2,1.77595113306538
+"Linear","category_name",3,3.5011382876546
+"Lasso","category_name",3,0.0604628991448664
+"Random forest","category_name",3,0.874194756085018
+"Boosting","category_name",3,1.73961107051773
+"Linear","customer_segment",1,-0.000234665900478603
+"Lasso","customer_segment",1,0
+"Random forest","customer_segment",1,0.0352453065597444
+"Boosting","customer_segment",1,0
+"Linear","customer_segment",2,-0.000435259623415618
+"Lasso","customer_segment",2,0
+"Random forest","customer_segment",2,0.0401568822765199
+"Boosting","customer_segment",2,0
+"Linear","customer_segment",3,0.000993554844711753
+"Lasso","customer_segment",3,0
+"Random forest","customer_segment",3,-0.0353811070192052
+"Boosting","customer_segment",3,0
+"Linear","market",1,-0.00389099117461456
+"Lasso","market",1,0
+"Random forest","market",1,-0.0744099847091064
+"Boosting","market",1,0
+"Linear","market",2,0.00786768171737151
+"Lasso","market",2,0
+"Random forest","market",2,-0.0665579764410467
+"Boosting","market",2,0
+"Linear","market",3,2.81436432203463e-06
+"Lasso","market",3,0
+"Random forest","market",3,-0.0605410615009134
+"Boosting","market",3,0
+"Linear","order_region",1,-0.0109479219889863
+"Lasso","order_region",1,-0.00306408397234748
+"Random forest","order_region",1,-0.0356255105530465
+"Boosting","order_region",1,-0.00859467129407676
+"Linear","order_region",2,-0.0153530454051634
+"Lasso","order_region",2,-0.00581331261112439
+"Random forest","order_region",2,-0.0296820450978856
+"Boosting","order_region",2,-0.0099713587098762
+"Linear","order_region",3,-0.00560933757716953
+"Lasso","order_region",3,-0.00126178331130689
+"Random forest","order_region",3,0.0189682293520121
+"Boosting","order_region",3,-0.00236437847097193

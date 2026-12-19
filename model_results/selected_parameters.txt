@@ -1,0 +1,14 @@
+$selected_model
+[1] "Lasso"
+
+$lambda
+[1] 0.5736153
+
+$random_forest
+  mtry min_node
+3    2      200
+
+$boosting
+  depth rate trees
+1     1 0.03   600
+

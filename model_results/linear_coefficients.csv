@@ -1,0 +1,82 @@
+"term","estimate"
+"(Intercept)",-2.65685811948286
+"order_item_quantity",5.61229280073893
+"order_item_product_price",-0.0244016715257788
+"order_item_discount_rate",-28.9572100796619
+"category_nameAs Seen on  TV!",6.31977797006105
+"category_nameBaby ",9.81432156640563
+"category_nameBaseball & Softball",11.7709882603783
+"category_nameBasketball",41.0880510906251
+"category_nameBooks ",4.40255096165955
+"category_nameBoxing & MMA",9.80575891081291
+"category_nameCameras ",66.5497616832342
+"category_nameCamping & Hiking",39.2049598551133
+"category_nameCardio Equipment",22.9688569216924
+"category_nameCDs ",3.45180510914794
+"category_nameChildren's Clothing",51.8532191650077
+"category_nameCleats",10.6296726556002
+"category_nameComputers",174.935643741293
+"category_nameConsumer Electronics",36.0945801711475
+"category_nameCrafts",59.9890437751676
+"category_nameDVDs",19.8031837836032
+"category_nameElectronics",2.93945931467535
+"category_nameFishing",54.2681251764558
+"category_nameFitness Accessories",11.880042025152
+"category_nameGarden",74.9740889037122
+"category_nameGirls' Apparel",5.96053945004846
+"category_nameGolf Apparel",1.42327262626774
+"category_nameGolf Bags & Carts",29.4137185911945
+"category_nameGolf Balls",-3.88308261743679
+"category_nameGolf Gloves",4.42423437325016
+"category_nameGolf Shoes",14.4846958834878
+"category_nameHealth and Beauty",34.8294554627214
+"category_nameHockey",1.19377047094086
+"category_nameHunting & Shooting",6.06106768469604
+"category_nameIndoor/Outdoor Games",7.72489078949763
+"category_nameKids' Golf Clubs",24.9144939046926
+"category_nameLacrosse",3.35238973185454
+"category_nameMen's Clothing",16.8980358941311
+"category_nameMen's Footwear",17.9788973900763
+"category_nameMen's Golf Clubs",13.6493701598893
+"category_nameMusic",40.4787137374661
+"category_namePet Supplies",11.9067053776269
+"category_nameShop By Sport",2.71927347411684
+"category_nameSoccer",24.2011260711372
+"category_nameSporting Goods",41.7058830690327
+"category_nameStrength Training",1.89060986421245
+"category_nameTennis & Racquet",7.930420893844
+"category_nameToys",3.93085812628235
+"category_nameTrade-In",0.284692096713816
+"category_nameVideo Games",6.28003397264099
+"category_nameWater Sports",26.9958671191802
+"category_nameWomen's Apparel",7.57671065817578
+"category_nameWomen's Clothing",35.3718486063588
+"category_nameWomen's Golf Clubs",27.3130182175712
+"customer_segmentCorporate",0.110671820645196
+"customer_segmentHome Office",-0.375478942239322
+"marketEurope",-0.949007230804802
+"marketLATAM",0.0769887149621575
+"marketPacific Asia",-2.41761634287288
+"marketUSCA",1.3678240304211
+"order_regionCaribbean",-2.01375508574572
+"order_regionCentral Africa",-6.27523589744635
+"order_regionCentral America",-0.0207037871749385
+"order_regionCentral Asia",3.53610239120393
+"order_regionEast Africa",-0.675566121192862
+"order_regionEast of USA",-1.47040654196867
+"order_regionEastern Asia",-0.327640283742552
+"order_regionEastern Europe",-0.976134212453125
+"order_regionNorth Africa",-3.69757651933822
+"order_regionNorthern Europe",-0.0789026460964654
+"order_regionOceania",-2.41229903550335
+"order_regionSouth America",NA
+"order_regionSouth Asia",1.43637778771902
+"order_regionSouth of  USA ",-1.24918132981041
+"order_regionSoutheast Asia",1.90763389449469
+"order_regionSouthern Africa",2.6262647875201
+"order_regionSouthern Europe",1.03823437594241
+"order_regionUS Center ",-1.82490702696233
+"order_regionWest Africa",NA
+"order_regionWest Asia",NA
+"order_regionWest of USA ",-2.87883103904435
+"order_regionWestern Europe",NA

@@ -1,0 +1,8 @@
+"feature","RMSE_increase","shuffle_sd"
+"order_item_product_price",1.87797317159101,0.0425176452839511
+"order_item_quantity",0.524963454993847,0.0245872843538162
+"category_name",0.0513292550221015,0.010433111463138
+"order_item_discount_rate",0.0263220321658508,0.00474600932700894
+"customer_segment",0,0
+"market",0,0
+"order_region",-0.00258079338172005,0.000602050117135062
